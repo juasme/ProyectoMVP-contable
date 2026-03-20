@@ -1,0 +1,153 @@
+/* Reutilizamos las variables de color del proyecto */
+:root {
+    --bg-light: #F4F6F8;
+    --white: #FFFFFF;
+    --sidebar-bg: #1E293B; /* Azul corporativo para el botón */
+    --sidebar-hover: #334155;
+    --text-main: #0F172A;
+    --text-muted: #64748B;
+    --border-color: #E2E8F0;
+}
+
+/* Reseteo básico y tipografía */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--bg-light);
+    color: var(--text-main);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* --- LOGIN WRAPPER --- */
+.login-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 20px;
+}
+
+/* --- LOGIN BOX --- */
+.login-box {
+    background-color: var(--white);
+    padding: 48px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Sombra suave */
+    border: 1px solid var(--border-color);
+    width: 100%;
+    max-width: 400px; /* Ancho máximo para el form */
+}
+
+/* --- LOGO --- */
+.logo-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 32px;
+}
+
+.login-logo {
+    max-width: 120px; /* Tamaño del logo azul proporcionado */
+    height: auto;
+}
+
+/* --- HEADER --- */
+.login-header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.login-header h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-bottom: 8px;
+}
+
+.login-header p {
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+/* --- FORMULARIO --- */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.form-group input:focus {
+    border-color: var(--sidebar-bg); /* Azul al hacer focus */
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(30, 41, 59, 0.1);
+}
+
+/* --- BOTÓN --- */
+.form-actions {
+    margin-top: 12px;
+}
+
+.btn-primary {
+    width: 100%;
+    background-color: var(--sidebar-bg);
+    color: var(--white);
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: var(--sidebar-hover);
+}
+
+/* --- ENLACES --- */
+.login-links {
+    text-align: center;
+    margin-top: 24px;
+    font-size: 14px;
+    color: var(--text-muted);
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.login-links a {
+    color: var(--text-muted);
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.login-links a:hover {
+    color: var(--sidebar-bg);
+    text-decoration: underline;
+}
+
+.login-links span {
+    color: var(--border-color);
+}

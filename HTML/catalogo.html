@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Cuentas - ContaWeb</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="app-container">
+        
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>ContaWeb</h2>
+                <p>MVP Demo</p>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="index.html">Dashboard</a></li>
+                    <li><a href="#">Transacciones</a></li>
+                    <li class="active"><a href="catalogo.html">Catálogo de Cuentas</a></li>
+                    <li><a href="factura-form.html">Facturas</a></li>
+                    <li><a href="#">Soportes</a></li>
+                    <li><a href="#">Reportes</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="#">Cerrar sesión</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            
+            <header class="top-header">
+                <div class="company-info">
+                    <strong>Empresa ABC S.A.S.</strong>
+                </div>
+                <div class="user-info">
+                    <span class="user-name">Juan Camilo</span>
+                    <span class="badge-role">Contador</span>
+                </div>
+            </header>
+
+            <section class="content-area">
+                <div class="page-header" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px;">
+                    <div>
+                        <h1>Catálogo de Cuentas</h1>
+                        <p style="color: #64748B;">Estructura contable principal del negocio</p>
+                    </div>
+                    <button class="btn-primary" style="background-color: #10B981; border: none; padding: 10px 15px; border-radius: 4px; color: white; cursor: pointer; font-size: 14px;">
+                        + Agregar Cuenta
+                    </button>
+                </div>
+
+                <div style="background: white; padding: 20px; border-radius: 8px; border: 1px solid #E2E8F0; margin-bottom: 30px; display: flex; gap: 15px; align-items: center;">
+                    <input type="text" placeholder="Buscar por código o nombre..." style="flex-grow: 1; padding: 12px; border: 1px solid #E2E8F0; border-radius: 6px; outline: none;">
+                    <select style="padding: 12px; border: 1px solid #E2E8F0; border-radius: 6px; background: white; cursor: pointer;">
+                        <option>Todos los tipos</option>
+                        <option>Activo</option>
+                        <option>Pasivo</option>
+                        <option>Ingresos</option>
+                        <option>Gastos</option>
+                    </select>
+                </div>
+
+                <div class="table-container">
+                    <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 14px;">
+                        <thead>
+                            <tr style="color: #0F172A; border-bottom: 2px solid #E2E8F0;">
+                                <th style="padding: 12px 10px; width: 80px;">Código</th>
+                                <th style="padding: 12px 10px;">Nombre de la Cuenta</th>
+                                <th style="padding: 12px 10px; width: 100px;">Tipo</th>
+                                <th style="padding: 12px 10px; width: 100px;">Estado</th>
+                                <th style="padding: 12px 10px; width: 80px;">Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="border-bottom: 1px solid #F1F5F9;">
+                                <td style="padding: 12px 10px; font-weight: 700;">1</td>
+                                <td style="padding: 12px 10px;">Activo</td>
+                                <td style="padding: 12px 10px; color: #64748B;">Clase</td>
+                                <td style="padding: 12px 10px;">Activo</td>
+                                <td style="padding: 12px 10px;"><button style="cursor: pointer; padding: 2px 8px;">Editar</button></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid #F1F5F9;">
+                                <td style="padding: 12px 10px;">11</td>
+                                <td style="padding: 12px 10px;">Disponible</td>
+                                <td style="padding: 12px 10px; color: #64748B;">Grupo</td>
+                                <td style="padding: 12px 10px;">Activo</td>
+                                <td style="padding: 12px 10px;"><button style="cursor: pointer; padding: 2px 8px;">Editar</button></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid #F1F5F9;">
+                                <td style="padding: 12px 10px;">1105</td>
+                                <td style="padding: 12px 10px;">Caja</td>
+                                <td style="padding: 12px 10px; color: #64748B;">Cuenta</td>
+                                <td style="padding: 12px 10px;">Activo</td>
+                                <td style="padding: 12px 10px;"><button style="cursor: pointer; padding: 2px 8px;">Editar</button></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid #F1F5F9;">
+                                <td style="padding: 12px 10px; font-weight: 700;">4</td>
+                                <td style="padding: 12px 10px;">Ingresos</td>
+                                <td style="padding: 12px 10px; color: #64748B;">Clase</td>
+                                <td style="padding: 12px 10px;">Activo</td>
+                                <td style="padding: 12px 10px;"><button style="cursor: pointer; padding: 2px 8px;">Editar</button></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid #F1F5F9;">
+                                <td style="padding: 12px 10px;">4135</td>
+                                <td style="padding: 12px 10px;">Comercio al por mayor y al por menor</td>
+                                <td style="padding: 12px 10px; color: #64748B;">Cuenta</td>
+                                <td style="padding: 12px 10px;">Activo</td>
+                                <td style="padding: 12px 10px;"><button style="cursor: pointer; padding: 2px 8px;">Editar</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nueva Factura Electrónica - ContaWeb</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css"> <link rel="stylesheet" href="forms.css">  </head>
+<body>
+
+    <div class="app-container">
+        
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>ContaWeb</h2>
+                <p>MVP Demo</p>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="index.html">Dashboard</a></li>
+                    <li><a href="#">Transacciones</a></li>
+                    <li><a href="#">Catálogo de Cuentas</a></li>
+                    <li class="active"><a href="factura-form.html">Facturas</a></li>
+                    <li><a href="#">Soportes</a></li>
+                    <li><a href="#">Reportes</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="#">Cerrar sesión</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            
+            <header class="top-header">
+                <div class="company-info">
+                    <strong>Empresa ABC S.A.S.</strong>
+                </div>
+                <div class="user-info">
+                    <span class="user-name">Juan Camilo</span>
+                    <span class="badge-role">Contador</span>
+                </div>
+            </header>
+
+            <section class="content-area">
+                <div class="page-header">
+                    <h1>Crear Factura Electrónica de Venta</h1>
+                    <p>Diligencia los datos obligatorios exigidos por la DIAN</p>
+                </div>
+
+                <div class="form-card">
+                    <form action="#">
+                        
+                        <div class="form-section">
+                            <h3>1. Datos del Adquirente</h3>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label>NIT / Identificación *</label>
+                                    <input type="text" placeholder="Ej: 800.987.654-3" class="input-id">
+                                </div>
+                                <div class="form-group">
+                                    <label>Razón Social / Nombres *</label>
+                                    <input type="text" placeholder="Nombre del cliente" class="input-name">
+                                </div>
+                                <div class="form-group">
+                                    <label>Correo Electrónico</label>
+                                    <input type="email" placeholder="cliente@empresa.com">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h3>2. Condiciones de Pago</h3>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label>Forma de Pago *</label>
+                                    <select class="select-paymode">
+                                        <option value="contado">Contado</option>
+                                        <option value="credito">Crédito</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Medio de Pago</label>
+                                    <select>
+                                        <option value="transferencia">Transferencia Bancaria</option>
+                                        <option value="efectivo">Efectivo</option>
+                                        <option value="tarjeta">Tarjeta de Crédito</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Plazo (Días)</label>
+                                    <input type="number" placeholder="Ej: 30" class="input-term" disabled>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h3>3. Detalle de Bienes o Servicios</h3>
+                            <div class="table-scroll">
+                                <table class="items-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Código</th>
+                                            <th>Descripción</th>
+                                            <th>Cant.</th>
+                                            <th>Unidad</th>
+                                            <th>Val. Unitario</th>
+                                            <th>IVA %</th>
+                                            <th>Subtotal</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><input type="text" placeholder="Cód." class="input-code"></td>
+                                            <td><input type="text" placeholder="Descripción" class="input-desc"></td>
+                                            <td><input type="number" value="1" class="input-qty short-input"></td>
+                                            <td><input type="text" value="UN" class="short-input"></td>
+                                            <td><input type="number" placeholder="$ 0" class="input-unitval"></td>
+                                            <td>
+                                                <select class="input-tax short-input">
+                                                    <option value="19">19%</option>
+                                                    <option value="5">5%</option>
+                                                    <option value="0">0%</option>
+                                                </select>
+                                            </td>
+                                            <td class="row-subtotal">$ 0.00</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <button type="button" class="btn-text">+ Agregar línea</button>
+                        </div>
+
+                        <div class="form-totals-container">
+                            <div class="form-totals-box">
+                                <div class="total-row">
+                                    <span>Subtotal:</span>
+                                    <span class="subtotal-val">$ 0.00</span>
+                                </div>
+                                <div class="total-row">
+                                    <span>IVA:</span>
+                                    <span class="tax-val">$ 0.00</span>
+                                </div>
+                                <div class="total-row grand-total">
+                                    <span>Total Factura:</span>
+                                    <span class="grandtotal-val">$ 0.00</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-actions-bottom">
+                            <button type="button" class="btn-secondary">Cancelar</button>
+                            <button type="submit" class="btn-primary">Generar y Transmitir a DIAN</button>
+                        </div>
+
+                    </form>
+                </div>
+
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>

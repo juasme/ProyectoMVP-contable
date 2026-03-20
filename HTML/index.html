@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo - Software Contable MVP</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="app-container">
+        
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>ContaWeb</h2>
+                <p>MVP Demo</p>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="active"><a href="#">Dashboard</a></li>
+                    <li><a href="#">Transacciones</a></li>
+                    <li><a href="#">Catálogo de Cuentas</a></li>
+                    <li><a href="#">Facturas</a></li>
+                    <li><a href="#">Soportes</a></li>
+                    <li><a href="#">Reportes</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="#">Cerrar sesión</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            
+            <header class="top-header">
+                <div class="company-info">
+                    <strong>Empresa ABC S.A.S.</strong>
+                </div>
+                <div class="user-info">
+                    <span class="user-name">Juan Camilo</span>
+                    <span class="badge-role">Contador</span>
+                </div>
+            </header>
+
+            <section class="content-area">
+                <div class="page-header">
+                    <h1>Dashboard</h1>
+                    <p>Resumen general del periodo actual</p>
+                </div>
+
+                <div class="summary-cards">
+                    <div class="card">
+                        <h3>Ingresos del mes</h3>
+                        <p class="amount success">$8.500.000</p>
+                    </div>
+                    <div class="card">
+                        <h3>Gastos del mes</h3>
+                        <p class="amount danger">$3.200.000</p>
+                    </div>
+                    <div class="card">
+                        <h3>Utilidad</h3>
+                        <p class="amount">$5.300.000</p>
+                    </div>
+                    <div class="card">
+                        <h3>Cuentas por Cobrar</h3>
+                        <p class="amount warning">$1.200.000</p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+</body>
+</html>
